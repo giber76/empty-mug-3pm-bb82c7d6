@@ -1,3 +1,5 @@
+"""Write one 3pm text from an empty desk mug to /output/entry.txt."""
+
 import os
 
 TEXT = (
